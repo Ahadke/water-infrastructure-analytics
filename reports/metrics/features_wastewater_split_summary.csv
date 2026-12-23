@@ -1,0 +1,4 @@
+split,observations,start_date,end_date,valid_flow_targets,valid_bod_targets,valid_cod_targets
+test,101,1991-07-22,1991-10-30,50,57,56
+train,467,1990-01-01,1991-04-12,385,363,371
+validation,100,1991-04-13,1991-07-21,73,82,80

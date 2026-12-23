@@ -1,0 +1,4 @@
+split,observations,catchments,start_date,end_date,valid_1d_targets,valid_3d_targets,valid_7d_targets
+test,15888,29,2013-07-02,2014-12-31,14806,14748,14632
+train,76680,30,2005-01-01,2011-12-31,76650,76590,76470
+validation,16166,30,2012-01-01,2013-07-01,16136,16076,15956
