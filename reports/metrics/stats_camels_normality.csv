@@ -1,0 +1,4 @@
+,variable,sample_size,statistic,p_value,reject_normality
+0,streamflow_m3s,2556,0.570856895533205,6.196265260560922e-62,True
+1,precipitation_mm,2556,0.5828125647940792,2.0631374111642832e-61,True
+2,temperature_mean_c,2556,0.965909290529951,3.915975804802104e-24,True

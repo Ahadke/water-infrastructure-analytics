@@ -1,0 +1,6 @@
+,variable,observations,adf_statistic,p_value,lags_used,reject_unit_root,status
+0,Streamflow,2556,-10.413005112901002,1.783874135236602e-18,7.0,True,
+1,Precipitation,2556,-42.28281325122521,0.0,0.0,True,
+2,Wastewater flow,7,,,,,Insufficient or constant data
+3,Differenced streamflow,2555,-15.452502501061005,2.7723708835756896e-28,25.0,True,
+4,Differenced wastewater,6,,,,,Insufficient or constant data
