@@ -1,0 +1,51 @@
+# Data Analysis
+pandas
+numpy
+
+# Data Engineering
+pyspark==3.5.4
+duckdb
+pyarrow
+
+# Statistical Analysis
+scipy
+statsmodels
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+joblib
+
+# Explainability
+shap
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Geospatial Analytics
+geopandas
+folium
+shapely
+pyproj
+
+# Dashboard
+dash
+dash-bootstrap-components
+
+# MLOps
+mlflow
+
+# API
+fastapi
+uvicorn
+
+# Development and Testing
+jupyter
+ipykernel
+pytest
+pyyaml
+requests
+tqdm
