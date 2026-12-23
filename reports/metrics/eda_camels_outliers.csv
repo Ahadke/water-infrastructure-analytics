@@ -1,0 +1,5 @@
+,variable,lower_bound,upper_bound,outlier_count,outlier_percentage
+0,streamflow_m3s,-37.67910399648,80.147294672832,329,9.008762322015334
+1,precipitation_mm,-6.045,10.075,378,10.350492880613363
+2,temperature_mean_c,-25.505,41.855,0,0.0
+3,solar_radiation,-100.26249999999999,746.0575,0,0.0
