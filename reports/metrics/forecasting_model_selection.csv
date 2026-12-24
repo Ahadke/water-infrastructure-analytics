@@ -1,0 +1,7 @@
+task,selected_model,validation_rmse
+streamflow_1d,Tuned_LightGBM,6.646459025142177
+streamflow_3d,RandomForest,9.806267176724695
+streamflow_7d,RandomForest,11.573068346057102
+influent_flow_1d,Tuned_RandomForest,4925.905621482727
+effluent_bod_1d,LightGBM,11.422733766230188
+effluent_cod_1d,RandomForest,41.69963938843393

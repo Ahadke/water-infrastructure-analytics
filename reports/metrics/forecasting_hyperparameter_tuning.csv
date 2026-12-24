@@ -1,0 +1,4 @@
+task,model,best_parameters,cv_rmse,validation_rmse
+streamflow_1d,LightGBM,"{'model__learning_rate': 0.05, 'model__num_leaves': 15}",10.478302197409297,6.646459025142177
+influent_flow_1d,RandomForest,"{'model__max_depth': 10, 'model__min_samples_leaf': 5}",5544.976604747946,4925.905621482727
+effluent_bod_1d,LightGBM,"{'model__learning_rate': 0.03, 'model__num_leaves': 15}",16.736138015267027,11.430264579792176
