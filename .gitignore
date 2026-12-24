@@ -262,3 +262,10 @@ __pycache__/
 # Exclude API credentials and generated map HTML
 .env
 reports/maps/*.html
+
+# Exclude local MLflow databases and generated model artifacts
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+models/uncertainty/
