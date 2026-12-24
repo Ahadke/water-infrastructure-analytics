@@ -1,0 +1,133 @@
+/* Define a professional environmental analytics dashboard theme */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F1F5F9;
+    color: #163047;
+}
+
+.container {
+    max-width: 1600px;
+    margin: auto;
+}
+
+.header {
+    background: linear-gradient(120deg, #102D40, #176B87);
+    color: white;
+    padding: 30px;
+}
+
+.header h1 {
+    margin: 0 0 12px;
+    font-size: 29px;
+}
+
+.header p {
+    color: #D1E9EF;
+    margin: 0;
+}
+
+main {
+    padding: 24px;
+}
+
+h2, h3 {
+    color: #163047;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.kpi-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #159895;
+    box-shadow: 0 2px 8px #00000008;
+}
+
+.kpi-card h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.kpi-title {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.kpi-card p {
+    color: #64748B;
+    font-size: 13px;
+}
+
+.chart {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #E2E8F0;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px 24px 0;
+}
+
+.filters label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.table-container {
+    overflow-x: auto;
+    background: white;
+    margin-bottom: 24px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background: #176B87;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+tr:nth-child(even) {
+    background: #F8FAFC;
+}
+
+footer {
+    text-align: center;
+    color: #64748B;
+    font-size: 13px;
+    padding: 25px;
+}

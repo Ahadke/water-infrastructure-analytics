@@ -1,0 +1,12 @@
+{
+    "reference_roc_auc": 0.9692234952609241,
+    "current_roc_auc": 0.9644276103864873,
+    "current_pr_auc": 0.8326939591073307,
+    "roc_auc_drop": 0.004795884874436829,
+    "max_psi": 20.205630613887525,
+    "features_with_high_drift": 16,
+    "drift_alert": true,
+    "reference_end": "2014-02-03 00:00:00",
+    "monitoring_end": "2014-07-17 00:00:00",
+    "run_timestamp_seconds": 1798103596.051786
+}

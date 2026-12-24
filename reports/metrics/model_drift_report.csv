@@ -1,0 +1,116 @@
+feature,PSI,status,reference_missing_rate,current_missing_rate
+year,20.205630613887525,High Drift,0.0,0.0
+month_sin,18.826798482015164,High Drift,0.0,0.0
+day_of_year,17.89253873478126,High Drift,0.0,0.0
+month,15.62342291247537,High Drift,0.0,0.0
+day_of_year_sin,15.46010996241764,High Drift,0.0,0.0
+quarter,10.807446992798152,High Drift,0.0,0.0
+day_of_year_cos,6.224720338994791,High Drift,0.0,0.0
+daylight_seconds,3.229941544325567,High Drift,0.0,0.0
+month_cos,2.9685352799025377,High Drift,0.0,0.0
+solar_radiation,0.7992860228500898,High Drift,0.0,0.0
+solar_radiation_lag_1,0.7625634903587926,High Drift,0.0,0.0
+solar_radiation_lag_3,0.7015675840696511,High Drift,0.0,0.0
+solar_radiation_lag_7,0.5983776136943634,High Drift,0.0,0.0
+risk_score,0.47724925959519693,High Drift,0.0,0.0
+solar_radiation_lag_14,0.44153494111945113,High Drift,0.0,0.0
+temperature_mean_c_lag_30,0.4216416885909461,High Drift,0.0,0.0
+streamflow_m3s_rolling_std_3,0.23885822371469717,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_mean_30,0.22354515009195308,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_mean_3,0.2208578545780632,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_max_3,0.22003721416319127,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_max_30,0.21852878690748506,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_max_7,0.21788066083848667,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_mean_7,0.21367580131003755,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_std_14,0.20800858485322055,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_mean_14,0.19551036622258022,Moderate Drift,0.0,0.0
+streamflow_m3s,0.1923373758483003,Moderate Drift,0.0,0.0
+streamflow_m3s_lag_1,0.1910436978533439,Moderate Drift,0.0,0.0
+streamflow_m3s_lag_3,0.18602615226671929,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_std_7,0.1830568730743742,Moderate Drift,0.0,0.0
+streamflow_m3s_lag_7,0.17936639545967176,Moderate Drift,0.0,0.0
+temperature_mean_c_rolling_mean_30,0.1763092204045946,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_max_14,0.17493274788643348,Moderate Drift,0.0,0.0
+streamflow_m3s_rolling_std_30,0.1715870876735679,Moderate Drift,0.0,0.0
+solar_radiation_lag_30,0.16339060909558434,Moderate Drift,0.0,0.0
+streamflow_m3s_lag_14,0.1611587418967611,Moderate Drift,0.0,0.0
+temperature_mean_c_rolling_max_30,0.1559004614599137,Moderate Drift,0.0,0.0
+streamflow_change_7d,0.14914469470758757,Moderate Drift,0.0,0.0
+streamflow_change_1d,0.13296502661951182,Moderate Drift,0.0,0.0
+temperature_mean_c_rolling_std_30,0.12513733692935267,Moderate Drift,0.0,0.0
+temperature_mean_c_lag_14,0.12431084166827103,Moderate Drift,0.0,0.0
+streamflow_m3s_lag_30,0.11132259815139293,Moderate Drift,0.0,0.0
+temperature_mean_c_rolling_mean_14,0.10125111501120511,Moderate Drift,0.0,0.0
+temperature_mean_c_rolling_mean_7,0.07533505351209699,Stable,0.0,0.0
+precipitation_mm_rolling_max_30,0.07465824952692615,Stable,0.0,0.0
+temperature_mean_c_lag_7,0.06591119453225591,Stable,0.0,0.0
+precipitation_mm_rolling_max_14,0.05974904428718431,Stable,0.0,0.0
+temperature_mean_c_rolling_std_14,0.05906219368678569,Stable,0.0,0.0
+temperature_mean_c_rolling_max_7,0.054149762346930835,Stable,0.0,0.0
+temperature_mean_c_rolling_std_7,0.04689598446680342,Stable,0.0,0.0
+temperature_mean_c_rolling_max_14,0.045926270705197655,Stable,0.0,0.0
+temperature_mean_c_lag_3,0.045340190620871565,Stable,0.0,0.0
+temperature_mean_c_rolling_mean_3,0.044299673082316006,Stable,0.0,0.0
+rainfall_sum_14d,0.04375416998527953,Stable,0.0,0.0
+precipitation_mm_rolling_mean_14,0.04375416998527953,Stable,0.0,0.0
+precipitation_mm_rolling_std_14,0.04315416747771292,Stable,0.0,0.0
+temperature_min_c,0.041953674773883266,Stable,0.0,0.0
+temperature_mean_c_rolling_max_3,0.04187454311536254,Stable,0.0,0.0
+temperature_mean_c,0.041416469583527564,Stable,0.0,0.0
+temperature_mean_c_lag_1,0.040677269429040694,Stable,0.0,0.0
+temperature_range_c,0.04023408141638336,Stable,0.0,0.0
+temperature_mean_c_rolling_std_3,0.037889942797891735,Stable,0.0,0.0
+precipitation_mm_rolling_std_30,0.03702682809286343,Stable,0.0,0.0
+antecedent_precipitation_index,0.03624800126647634,Stable,0.0,0.0
+temperature_max_c,0.03182990032091229,Stable,0.0,0.0
+precipitation_mm_rolling_mean_30,0.02990981522701578,Stable,0.0,0.0
+rainfall_sum_30d,0.02990981522701578,Stable,0.0,0.0
+rainfall_sum_7d,0.029688548146664093,Stable,0.0,0.0
+precipitation_mm_rolling_mean_7,0.029688548146664093,Stable,0.0,0.0
+vapor_pressure,0.028495723763859504,Stable,0.0,0.0
+precipitation_mm_rolling_max_7,0.027309423313596037,Stable,0.0,0.0
+precipitation_mm_rolling_std_7,0.023998705578473323,Stable,0.0,0.0
+precipitation_mm_rolling_max_3,0.01956024257367851,Stable,0.0,0.0
+precipitation_mm_rolling_std_3,0.017550002757304888,Stable,0.0,0.0
+precipitation_mm_rolling_mean_3,0.016175342219615727,Stable,0.0,0.0
+rainfall_sum_3d,0.016175342219615727,Stable,0.0,0.0
+day,0.015653879469507706,Stable,0.0,0.0
+precipitation_mm_lag_1,0.010224372626054228,Stable,0.0,0.0
+precipitation_mm_lag_3,0.00947731792223628,Stable,0.0,0.0
+precipitation_mm,0.009399789733460197,Stable,0.0,0.0
+precipitation_mm_lag_7,0.009196552258961665,Stable,0.0,0.0
+precipitation_mm_lag_30,0.007155552098564794,Stable,0.0,0.0
+precipitation_mm_lag_14,0.006497859945855696,Stable,0.0,0.0
+day_of_week,0.00037300276953732274,Stable,0.0,0.0
+is_weekend,6.0444559119507704e-05,Stable,0.0,0.0
+carbonate_rocks_frac,1.5063914865680172e-11,Stable,0.0,0.0
+water_frac,1.5063914850689378e-11,Stable,0.0,0.0
+organic_frac,1.5063914850689378e-11,Stable,0.0,0.0
+other_frac,1.5063914832826678e-11,Stable,0.0,0.0
+glim_2nd_class_frac,1.5063914812433952e-11,Stable,0.0,0.0
+huc_02,1.5063914809085205e-11,Stable,0.0,0.0
+geol_porostiy,1.5063914789786312e-11,Stable,0.0,0.0
+glim_1st_class_frac,6.685967012800782e-20,Stable,0.0,0.0
+soil_depth_statsgo,3.2486808569988594e-20,Stable,0.0,0.0
+root_depth_50,1.1190094040409081e-20,Stable,0.06896551724137931,0.06896551724137931
+root_depth_99,1.1190094040409081e-20,Stable,0.06896551724137931,0.06896551724137931
+geol_permeability,1.0854594550256857e-20,Stable,0.0,0.0
+gvf_max,4.157079533184382e-21,Stable,0.0,0.0
+silt_frac,4.157079533184382e-21,Stable,0.0,0.0
+elev_mean,4.157079533184382e-21,Stable,0.0,0.0
+gauge_lon,4.157079533184382e-21,Stable,0.0,0.0
+gauge_lat,4.157079533184382e-21,Stable,0.0,0.0
+area_gages2,4.157079533184382e-21,Stable,0.0,0.0
+slope_mean,4.157079533184382e-21,Stable,0.0,0.0
+max_water_content,4.157079533184382e-21,Stable,0.0,0.0
+area_geospa_fabric,4.157079533184382e-21,Stable,0.0,0.0
+lai_diff,4.157079533184382e-21,Stable,0.0,0.0
+soil_conductivity,4.157079533184382e-21,Stable,0.0,0.0
+soil_porosity,4.157079533184382e-21,Stable,0.0,0.0
+clay_frac,4.157079533184382e-21,Stable,0.0,0.0
+frac_forest,4.157079533184382e-21,Stable,0.0,0.0
+soil_depth_pelletier,4.157079533184382e-21,Stable,0.0,0.0
+lai_max,4.157079533184382e-21,Stable,0.0,0.0
+dom_land_cover_frac,4.157079533184382e-21,Stable,0.0,0.0
+gvf_diff,4.157079533184382e-21,Stable,0.0,0.0
+sand_frac,4.157079533184382e-21,Stable,0.0,0.0

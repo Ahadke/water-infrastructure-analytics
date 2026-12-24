@@ -1,0 +1,58 @@
+# Define automated model monitoring alert rules
+
+groups:
+  - name: water_model_monitoring
+
+    rules:
+
+      - alert: WaterModelDriftDetected
+
+        expr: water_drift_alert > 0 or water_nannyml_alert > 0
+
+        for: 1m
+
+        labels:
+          severity: warning
+
+        annotations:
+          summary: "Water infrastructure model drift detected"
+          description: "Review model performance and retraining results."
+
+
+      - alert: WaterModelPerformanceDrop
+
+        expr: water_roc_auc_drop > 0.10
+
+        for: 1m
+
+        labels:
+          severity: warning
+
+        annotations:
+          summary: "Significant ROC-AUC degradation"
+
+
+      - alert: MonitoringServiceUnavailable
+
+        expr: up{job="water_mlops"} == 0
+
+        for: 1m
+
+        labels:
+          severity: critical
+
+        annotations:
+          summary: "Model monitoring exporter unavailable"
+
+
+      - alert: MonitoringResultsStale
+
+        expr: time() - water_run_timestamp_seconds > 86400
+
+        for: 5m
+
+        labels:
+          severity: warning
+
+        annotations:
+          summary: "Monitoring results have not been refreshed"

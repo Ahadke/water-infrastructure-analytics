@@ -1,0 +1,3 @@
+method,observations,nominal_coverage,empirical_coverage,mean_interval_width,median_interval_width,normalized_mean_width,winkler_score
+Quantile Regression,14806,0.9,0.9076725651762799,7.47768747106023,0.37497638487155777,0.9630458105945998,12.921871920753055
+Conformalized Quantile Regression,14806,0.9,0.9076725651762799,7.47768747106023,0.37497638487155777,0.9630458105945998,12.921871920753055
