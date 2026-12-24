@@ -258,3 +258,7 @@ mlflow.db
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Exclude API credentials and generated map HTML
+.env
+reports/maps/*.html
