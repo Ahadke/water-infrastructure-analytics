@@ -1,0 +1,10 @@
+target,split,observations,normal_flow,high_flow,high_flow_pct
+target_high_flow_1d,train,76650,72838,3812,4.973255055446836
+target_high_flow_1d,validation,16136,15604,532,3.2969757064947944
+target_high_flow_1d,test,14806,14242,564,3.809266513575577
+target_high_flow_3d,train,76590,72788,3802,4.964094529311921
+target_high_flow_3d,validation,16076,15544,532,3.3092809156506595
+target_high_flow_3d,test,14748,14192,556,3.770002712232167
+target_high_flow_7d,train,76470,72694,3776,4.937884137570289
+target_high_flow_7d,validation,15956,15424,532,3.334168964652795
+target_high_flow_7d,test,14632,14088,544,3.7178786221979223
