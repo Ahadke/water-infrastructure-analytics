@@ -8,5 +8,9 @@
     "drift_alert": true,
     "reference_end": "2014-02-03 00:00:00",
     "monitoring_end": "2014-07-17 00:00:00",
-    "run_timestamp_seconds": 1798103596.051786
+    "run_timestamp_seconds": 1798107087.956395,
+    "nannyml_alert": true,
+    "retraining_triggered": true,
+    "manual_retraining_request": false,
+    "challenger_recommended": false
 }
